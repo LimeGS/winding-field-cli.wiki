@@ -1,0 +1,243 @@
+{
+  "source": {
+    "level": 0,
+    "metadata_sha256": "94065d12a2d185057f6f7cf3f1d55218b84eb261909571813b1ef218c6fe223d",
+    "origin_xyz": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "shape": [
+      12748,
+      9363,
+      9363
+    ],
+    "source": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0175A/volumes/20250521115057-8.640um-1.2m-116keV-masked.zarr",
+    "spacing_xyz": [
+      8.64,
+      8.64,
+      8.64
+    ]
+  },
+  "frame": "22760e377700e45bac854cb97c37a09dd9919fffb56972fc7be257c485d064f7",
+  "maps_sha256": "f49f4561c03d1f6a1a2e656c9fa1c9d1f26a2bca1f5691d3e7b02a389b254344",
+  "fibres": {
+    "afv_sha256": "5381f89d8a22626b17a2e5a0904fd2e0546813a3e3af773bd1362d7c58323f02",
+    "boundary_policy": "fragments stop at tile bounds or unsupported gaps",
+    "coordinates": "XYZ micrometres",
+    "count": 26,
+    "identity": {
+      "maps": "f49f4561c03d1f6a1a2e656c9fa1c9d1f26a2bca1f5691d3e7b02a389b254344",
+      "method": "bounded-streamlines-v1",
+      "seed_stride": 8,
+      "threshold": 0.5
+    },
+    "physical_accuracy": "UNVALIDATED",
+    "sha256": "7c5965f0e49617a4814f4186e57edde691ce08ccbb4ebce2cc73265873f3aeed",
+    "status": "FIBRES_READY"
+  },
+  "roi_zyx": [
+    [
+      1503,
+      4038,
+      6062
+    ],
+    [
+      1535,
+      4070,
+      6094
+    ]
+  ],
+  "code": {
+    "core_revision": null,
+    "cli_revision": "c4a9dd597b7de1ace4ba7600bfbd8a1360c23c53",
+    "cli_archive_sha256": null,
+    "files_sha256": {
+      "block_solver.py": "85e3cd244e590663fb77f58218ef51197832230603adba9470a733f4f72d1953",
+      "field_solver.py": "d439ed3dd97dbf25ab17bc4caa5a2bb72ae2ef927140a80adf06ab8c0fe93a49",
+      "field.py": "2e0539763f284d766d139da4c6d3a6356826744ddeeeeeb967601d4aa5386ff8",
+      "scroll.py": "1256f3aa0d9f0f3689968f1519b96c3ce0eaf39604593b4c67e86b9146d7b76b",
+      "compare_schwarz_tiles.py": "45a50e7350e548ce6dcf62f7e9ff6d380bc3f00367c6ad6b7fae668f96bdaacb"
+    }
+  },
+  "input_hashes": {
+    "PREPARED.json": "a263ee2f4f577c05b46f23a690ad4a002178aec39a3ecbdf94193c9437d3499d",
+    "FIBRES.json": "5cb80876f3e7ff9f6f76cb78069a544ddfa209d87e7d956c9bee3b31d8bb2859",
+    "fibres/fibres.sqlite": "7c5965f0e49617a4814f4186e57edde691ce08ccbb4ebce2cc73265873f3aeed"
+  },
+  "criteria": {
+    "mode": "absolute",
+    "required": true,
+    "min_observation_coverage": 0.99,
+    "max_global_residual": 0.01,
+    "max_raw_error_turns": 0.01,
+    "max_abs_pin_error_turns": 0.01
+  },
+  "residual": "Free rows over the fixed-eliminated RHS norm. Shape shifts all stored values to the reference pin. Absolute uses the stored free values and the prescribed pin.",
+  "shape_zyx": [
+    32,
+    32,
+    32
+  ],
+  "spacing_um": 8.64,
+  "shape_gauge": "subtract one median on common observations",
+  "anchor": {
+    "index_zyx": [
+      12,
+      0,
+      8
+    ],
+    "value": 0.01961567988685747
+  },
+  "full_pair_rows": 269,
+  "prior_seconds": 0.15483866701833904,
+  "prior_pitch_um": 34.56,
+  "reference_relative_residual": 9.888454710626494e-12,
+  "reference_rtol": 1e-11,
+  "schwarz_block": 16,
+  "schwarz_halo": 2,
+  "schwarz_coarse_factor": 4,
+  "tile_overlap_per_side": 6,
+  "local_rtol": 1e-07,
+  "local_maxiter": 12000,
+  "fibre_weight": 1,
+  "numpy": "2.4.6",
+  "torch": "2.15.0",
+  "scipy": "1.18.1",
+  "comparison": {
+    "schwarz-1": {
+      "seconds": 2.0578570420038886,
+      "sweeps": 1,
+      "scope": "all",
+      "rows": 269,
+      "common_nodes": 17880,
+      "expected_nodes": 17880,
+      "fraction": 1.0,
+      "median_offset_turns": 0.0032382044423351075,
+      "raw_rmse_turns": 0.012689514012122392,
+      "raw_max_abs_turns": 0.06793128700725255,
+      "aligned_p95_abs_turns": 0.024640909147582157,
+      "aligned_rmse_turns": 0.011921647905961025,
+      "aligned_max_abs_turns": 0.06469308256491745,
+      "reference_pin_error_turns": 1.5806085260083869e-09,
+      "absolute_global_residual": 0.8132080241666867,
+      "relative_global_residual": 0.41672906818950184,
+      "relative_dirichlet_residual_without_shift": 0.41672906818950184,
+      "criterion": {
+        "coverage": true,
+        "raw_max": false,
+        "pin": true,
+        "residual": false
+      },
+      "pass_numerical": false,
+      "interface_p95": 0.021364097319957996,
+      "sampled_process_peak_mib": 249.7
+    },
+    "schwarz-4": {
+      "seconds": 2.271078874997329,
+      "sweeps": 4,
+      "scope": "all",
+      "rows": 269,
+      "common_nodes": 17880,
+      "expected_nodes": 17880,
+      "fraction": 1.0,
+      "median_offset_turns": -0.0003500590622168287,
+      "raw_rmse_turns": 0.00034771938819697415,
+      "raw_max_abs_turns": 0.0003653384841723062,
+      "aligned_p95_abs_turns": 1.6563747707403625e-05,
+      "aligned_rmse_turns": 9.868756711418846e-06,
+      "aligned_max_abs_turns": 0.0003500591760227864,
+      "reference_pin_error_turns": 1.138059577132644e-10,
+      "absolute_global_residual": 0.00014960139360027403,
+      "relative_global_residual": 7.666334751034668e-05,
+      "relative_dirichlet_residual_without_shift": 7.666334750847499e-05,
+      "criterion": {
+        "coverage": true,
+        "raw_max": true,
+        "pin": true,
+        "residual": true
+      },
+      "pass_numerical": true,
+      "interface_p95": 0.0003559973032108865,
+      "sampled_process_peak_mib": 231.7
+    },
+    "schwarz-8": {
+      "seconds": 3.205151458038017,
+      "sweeps": 8,
+      "scope": "all",
+      "rows": 269,
+      "common_nodes": 17880,
+      "expected_nodes": 17880,
+      "fraction": 1.0,
+      "median_offset_turns": -4.2316290187194294e-06,
+      "raw_rmse_turns": 4.210947322051699e-06,
+      "raw_max_abs_turns": 4.505217841899167e-06,
+      "aligned_p95_abs_turns": 2.1212320960722896e-07,
+      "aligned_rmse_turns": 1.2835338604902466e-07,
+      "aligned_max_abs_turns": 4.231803469766787e-06,
+      "reference_pin_error_turns": 1.7445104735780426e-10,
+      "absolute_global_residual": 3.4559799978441905e-06,
+      "relative_global_residual": 1.7710195686509369e-06,
+      "relative_dirichlet_residual_without_shift": 1.7710190791000845e-06,
+      "criterion": {
+        "coverage": true,
+        "raw_max": true,
+        "pin": true,
+        "residual": true
+      },
+      "pass_numerical": true,
+      "interface_p95": 4.317607095130627e-06,
+      "sampled_process_peak_mib": 233.9
+    },
+    "tiles": {
+      "local": [
+        {
+          "tile": "000-000-000",
+          "rows": 216,
+          "seconds": 0.12095058400882408
+        },
+        {
+          "tile": "000-000-001",
+          "rows": 167,
+          "seconds": 0.12764441699255258
+        }
+      ],
+      "join_seconds": 2.1775220410199836,
+      "seconds": 2.4261170420213602,
+      "sweeps_per_tile": 1,
+      "seam_p95": 0.015,
+      "common_nodes": 17880,
+      "expected_nodes": 17880,
+      "fraction": 1.0,
+      "median_offset_turns": 0.002705715946748427,
+      "raw_rmse_turns": 0.0037503781939841534,
+      "raw_max_abs_turns": 0.012669725871922444,
+      "aligned_p95_abs_turns": 0.004890300327791476,
+      "aligned_rmse_turns": 0.002227678303391013,
+      "aligned_max_abs_turns": 0.009964009925174017,
+      "reference_pin_error_turns": 0.0033003533124679497,
+      "absolute_global_residual": 0.04686393619069732,
+      "relative_global_residual": 0.024015459611892012,
+      "relative_dirichlet_residual_without_shift": 0.02429430947506796,
+      "criterion": {
+        "coverage": true,
+        "raw_max": false,
+        "pin": true,
+        "residual": false
+      },
+      "pass_numerical": false,
+      "interface_p95": 0.010926064729032223,
+      "sampled_process_peak_mib": 234.4
+    }
+  },
+  "annotations_sha256": null,
+  "surface_provenance": null,
+  "runtime_core_pin_verified_by_source_sha256": "25493938d34c478f5a8f3fb196977133e9534649",
+  "measurement_notes": {
+    "platform": "macOS arm64 CPU",
+    "repetitions": 1,
+    "parent_rss": "resident_size via mach_task_basic_info, sampled at 5 ms intervals during each field or merge call only; excludes child processes",
+    "interface_p95": "unshifted absolute difference in turns against global FP64 reference on supported local x=15,16",
+    "driver_revision": "0649193e3ca28354eab37335196d104a983bf1f7"
+  }
+}
